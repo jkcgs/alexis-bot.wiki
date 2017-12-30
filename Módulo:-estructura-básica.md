@@ -1,0 +1,17 @@
+Los módulos deben ir en la carpeta `alexis/modules`, y pueden estar en una subcarpeta, según sea necesario. La estructura básica, en cuanto a código, es la siguiente:
+
+```py
+from alexis.base.command import Command
+
+
+class Ping(Command):
+    def __init__(self, bot):
+        super().__init__(bot)
+        self.name = 'ping'  # Nombre del comando
+        self.help = 'Responde al comando *ping*'  # Texto de ayuda del comando
+
+    async def handle(self, message, cmd):
+        await cmd.answer('Pong!')
+```
+
+Este es un módulo que contiene el comando `ping`, y que, al ser utilizado, se responderá con el mensaje `<nombre_autor>, Pong!`. El texto de ayuda se muestra al utilizar el comando `help`, el cual viene integrado.
