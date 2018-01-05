@@ -27,7 +27,7 @@ Puedes usar una imagen enviada con Discord para crear un macro. El parámetro ur
 
 ### !mute
 ```
-!mute <id, mención> [duración] [razón]
+!mute <id_usuario ó @mención> [duración] [razón]
 ```
 Una vez ejecutado, al usuario muteado se le enviará un mensaje vía PM con la advertencia de su muteo. La duración puede estar en el formato "3m", "1h", "10s", "1h30m", "1h30m30s", etc., y si es omitida, el usuario será desmuteado hasta que se utilice el comando `!unmute`. La razón es el texto que se le enviará junto a la advertencia vía PM.
 
