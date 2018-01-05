@@ -13,6 +13,14 @@ Por ejemplo, `!set xd :regional_indicator_x: :regional_indicator_d:` producirá 
 ![Sólo texto](https://imgur.com/4F2kt3Nl.png)
 
 #### Embed
+```
+!set <nombre> [url_imagen] | [título] | [descripción] | [color_embed]
+```
 El macro enviará un recuadro con el texto insertado en la configuración. Por ejemplo: `!set test https://cdn.discordapp.com/attachments/371456140393054210/376549128332640256/pig-face_1f437.png | Title | Spicy jalapeño ... | green` producirá lo siguiente:
 
 ![Embed](https://imgur.com/zVidUebl.png)
+
+Si quieres sólo colocar una imagen como embed, prueba con: `!set nombre url_imagen |` para que no haga conflicto con el formato del comando sólo-texto. Si quieres omitir algún parámetro, agrega un pipe de nuevo, por ejemplo, `!set nombre url_imagen | | texto_descripción`.
+
+##### Embed con imagen enviada desde Discord
+Puedes usar una imagen enviada con Discord para crear un macro. El parámetro url_imagen será omitido. Por ejemplo, si utilizas `!set nombre | título` con una imagen insertada en el mensaje, se creará un macro con "título", y la imagen enviada.
