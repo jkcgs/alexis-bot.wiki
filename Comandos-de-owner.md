@@ -24,3 +24,11 @@ Si quieres sólo colocar una imagen como embed, prueba con: `!set nombre url_ima
 
 ##### Embed con imagen enviada desde Discord
 Puedes usar una imagen enviada con Discord para crear un macro. El parámetro url_imagen será omitido. Por ejemplo, si utilizas `!set nombre | título` con una imagen insertada en el mensaje, se creará un macro con "título", y la imagen enviada.
+
+### !mute
+```
+!mute <id, mención> [duración] [razón]
+```
+Una vez ejecutado, al usuario muteado se le enviará un mensaje vía PM con la advertencia de su muteo. La duración puede estar en el formato "3m", "1h", "10s", "1h30m", "1h30m30s", etc., y si es omitida, el usuario será desmuteado hasta que se utilice el comando `!unmute`. La razón es el texto que se le enviará junto a la advertencia vía PM.
+
+Debes *crear un rol* "Muted" en el servidor, el cual será dado por el bot, y por ende, el bot *debe tener permisos de gestión de roles*. El bot reasignará el rol de muteado si el usuario sale y vuelve a ingresar al server.
