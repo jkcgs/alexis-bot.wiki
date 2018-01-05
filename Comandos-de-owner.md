@@ -1,4 +1,6 @@
 Estos comandos están orientados a los owner o moderadores del servidor.
+* [Macros: !set y !unset](#macros-set-y-unset)
+* [Mute](#mute)
 
 ### Macros: !set y !unset
 Estos comandos habilitarán el uso de macros en el servidor, los cuales son básicamente mostrar una imagen, un texto, o ámbos, mediante el comando !<macro>. Para crear uno, utiliza: 
