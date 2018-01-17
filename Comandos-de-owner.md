@@ -1,17 +1,17 @@
 Estos comandos están orientados a los owner o moderadores del servidor. Se recomienda tener activado el modo desarrollador para copiar las IDs de los elementos involucrados (mensajes, usuarios, canales)
 
-* asd
+* Comandos de entretención
   * [Macros: !set y !unset](#macros-set-y-unset)
   * [Starboard](#starboard)
   * [Feed de Reddit](#reddit)
-* asd
-  * [Advertencias (!warn)]
+* Comandos de moderación
+  * [Advertencias (!warn)](#warn)
   * [Mute](#mute)
   * [Kick](#kick)
   * [Ban (!realban)](#realban)
   * [clearreactions](#clearreactions-clr)
-* asd
-  * [Prefijo (prefix)](https://github.com/jkcgs/alexis-bot/wiki/Comandos-de-owner#prefix)
+* Comandos de moderación
+  * [Prefijo (prefix)](#prefix)
   * [Activar/desactivar comandos](#cmd)
   * [Rol de owner](#ownerrole)
   * [Idioma del bot](#lang)
