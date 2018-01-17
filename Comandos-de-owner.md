@@ -1,12 +1,22 @@
 Estos comandos están orientados a los owner o moderadores del servidor. Se recomienda tener activado el modo desarrollador para copiar las IDs de los elementos involucrados (mensajes, usuarios, canales)
 
-* [Macros: !set y !unset](#macros-set-y-unset)
-* [Mute](#mute)
-* [clearreactions](#clearreactions-clr)
-* [Prefijo (prefix)](https://github.com/jkcgs/alexis-bot/wiki/Comandos-de-owner#prefix)
-* [Activar/desactivar comandos](#cmd)
-* [Rol de owner](#ownerrole)
-* [Idioma del bot](#lang)
+* asd
+  * [Macros: !set y !unset](#macros-set-y-unset)
+  * [Starboard](#starboard)
+  * [Feed de Reddit](#reddit)
+* asd
+  * [Advertencias (!warn)]
+  * [Mute](#mute)
+  * [Kick](#kick)
+  * [Ban (!realban)](#realban)
+  * [clearreactions](#clearreactions-clr)
+* asd
+  * [Prefijo (prefix)](https://github.com/jkcgs/alexis-bot/wiki/Comandos-de-owner#prefix)
+  * [Activar/desactivar comandos](#cmd)
+  * [Rol de owner](#ownerrole)
+  * [Idioma del bot](#lang)
+
+## Comandos de entretención
 
 ### Macros: !set y !unset
 Estos comandos habilitarán el uso de macros en el servidor, los cuales son básicamente mostrar una imagen, un texto, o ámbos, mediante el comando !<macro>. Para crear uno, utiliza: 
@@ -37,12 +47,48 @@ Si quieres omitir algún parámetro, agrega un pipe de nuevo, por ejemplo, `!set
 ##### Embed con imagen enviada desde Discord
 Puedes usar una imagen enviada con Discord para crear un macro. El parámetro url_imagen será omitido. Por ejemplo, si utilizas `!set nombre | título` con una imagen insertada en el mensaje, se creará un macro con "título", y la imagen enviada.
 
+### !starboard 
+    !starboard <channel/disable/count/emojis/delemojis/nsfw> <args>
+
+Comando de gestión del Starboard. El Starboard es un canal (designado mediante "channel") que contiene los mensajes que han alcanzado cierta cantidad de reacciones (determinada por "count").
+**channel <canal=actual>**: Define el canal donde aparecerán los mensajes del starboard.
+**disable**: Desactiva el starboard
+**count <int>**: El número para una reacción que activará el starboard para un mensaje.
+**emojis <emoji1>...<emojiN>**: Los emojis que activarán el starboard.
+**delemojis**: Elimina los emojis que activarán el starboard, implicando que todos los emojis lo harán.
+**nsfw [on/off]**: Muestra o cambia (activa/desactiva) el estado del starboard para canales NSFW.
+
+### !reddit
+    !reddit <set|remove|list|posts> <args>
+
+Crear un feed de un subreddit en un canal de Discord. Enviará todos los posts nuevos de un subreddit a un canal determinado. Adicionalmente, cuenta los posts de los usuarios, y los entrega mediante un comando.
+**set <subreddit> [canal=actual]**: Agrega un subreddit para crear un feed en el canal determinado.
+**remove <subreddit> [canal=actual]**: Elimina el feed del subreddit del canal seleccionado.
+**list**: Lista los subreddits que están siendo seguidos.
+**posts <redditor>**: Muestra la cantidad de posts de un redditor (contados por el bot).
+
+## Comandos de moderación
+
+### !warn
+    !warn <id_usuario ó @mención> <razón>
+Le da una advertencia al usuario, y se la envía por mensaje directo.
+
 ### !mute
     !mute <id_usuario ó @mención> [duración] [razón]
 
 Una vez ejecutado, al usuario muteado se le enviará un mensaje vía PM con la advertencia de su muteo. La duración puede estar en el formato "3m", "1h", "10s", "1h30m", "1h30m30s", etc., y si es omitida, el usuario será desmuteado hasta que se utilice el comando `!unmute`. La razón es el texto que se le enviará junto a la advertencia vía PM.
 
 Debes *crear un rol* "Muted" en el servidor, el cual será dado por el bot, y por ende, el bot *debe tener permisos de gestión de roles*. El bot reasignará el rol de muteado si el usuario sale y vuelve a ingresar al server.
+
+### !kick
+    !kick @usuario [razón]
+
+Kickea a un usuario del servidor. Le envía un mensaje directo al usuario con el aviso del kick, con la respectiva razón, si ha sido agregada. **Requiere darle permisos de kick al bot**.
+
+### !realban
+    !realban <id, mención> [días-eliminar-mensajes (0-7)] [razón]
+
+Banea a un usuario del servidor. Se da la opción de eliminar sus mensajes del servidor dado un rango de días, los cuales, si son cero, no se borra nada. También se puede agregar una razón, la cual será enviada en un mensaje directo al usuario que se le enviará al momento de ser baneado. **Requiere darle permisos de ban al bot**.
 
 ### !clearreactions, !clr
     !clr [#canal=actual] <id_mensaje1> ... <id_mensajeN>
@@ -51,6 +97,8 @@ Elimina todas las reacciones de un mensaje, según el canal y una o más IDs de 
 Ejemplos:
     !clr #general 403229930483089430 403230093037535232
     !clr 403230093037535232
+
+## Comandos de gestión
 
 ### !prefix
     !prefix [prefijo]
