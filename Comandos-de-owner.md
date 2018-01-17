@@ -2,6 +2,11 @@ Estos comandos están orientados a los owner o moderadores del servidor. Se reco
 
 * [Macros: !set y !unset](#macros-set-y-unset)
 * [Mute](#mute)
+* [clearreactions](#clearreactions-clr)
+* [Prefijo (prefix)](https://github.com/jkcgs/alexis-bot/wiki/Comandos-de-owner#prefix)
+* [Activar/desactivar comandos](#cmd)
+* [Rol de owner](#ownerrole)
+* [Idioma del bot](#lang)
 
 ### Macros: !set y !unset
 Estos comandos habilitarán el uso de macros en el servidor, los cuales son básicamente mostrar una imagen, un texto, o ámbos, mediante el comando !<macro>. Para crear uno, utiliza: 
