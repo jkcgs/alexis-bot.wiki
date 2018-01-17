@@ -9,7 +9,7 @@ Estos comandos están orientados a los owner o moderadores del servidor. Se reco
   * [Mute](#mute)
   * [Kick](#kick)
   * [Ban (!realban)](#realban)
-  * [clearreactions](#clearreactions-clr)
+  * [Eliinar reacciones](#clearreactions-clr)
 * Comandos de gestión
   * [Prefijo (prefix)](#prefix)
   * [Activar/desactivar comandos](#cmd)
