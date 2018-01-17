@@ -10,7 +10,7 @@ Estos comandos están orientados a los owner o moderadores del servidor. Se reco
   * [Kick](#kick)
   * [Ban (!realban)](#realban)
   * [clearreactions](#clearreactions-clr)
-* Comandos de moderación
+* Comandos de gestión
   * [Prefijo (prefix)](#prefix)
   * [Activar/desactivar comandos](#cmd)
   * [Rol de owner](#ownerrole)
