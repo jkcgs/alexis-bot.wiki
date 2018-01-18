@@ -16,4 +16,4 @@ class Ping(Command):
 
 Este es un módulo que contiene el comando `ping`, y que, al ser utilizado, se responderá con el mensaje `<nombre_autor>, Pong!`. El texto de ayuda se muestra al utilizar el comando `help`, el cual viene integrado.
 
-El argumento `cmd` es una instancia de [MessageCmd](https://github.com/jkcgs/alexis-bot/blob/dev/alexis/message_cmd.py) y ésta contiene varios atajos a funciones de Discord.py y otras funciones útiles. 
+El argumento `cmd` es una instancia de [MessageCmd](https://github.com/jkcgs/alexis-bot/blob/dev/alexis/message_cmd.py) y ésta contiene varios atajos a funciones de Discord.py y otras funciones útiles, como [`cmd.answer()`](https://github.com/jkcgs/alexis-bot/blob/dev/alexis/message_cmd.py#L55) que responde al mensaje recibido. 
