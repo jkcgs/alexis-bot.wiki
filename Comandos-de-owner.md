@@ -98,6 +98,18 @@ Ejemplos:
     !clr #general 403229930483089430 403230093037535232
     !clr 403230093037535232
 
+### !user, !!user
+    !user <id, usuario>, !user channel [#channel=actual]
+
+Entrega información sobre un usuario. Si se le agrega el prefijo dos veces, entrega, además, notas del usuario y los últimos nombres de usuario (no nicks) conocidos del usuario (sólo para owners). 
+
+Otra funcionalidad es crear un feed para mostrar la información del usuario una vez se ha unido uno a una guild, cuando se retira, y cuando se cambia el nombre. Para determinar el canal de este feed, usar la segunda forma del comando, `!user channel [#canal]`. Para definir una nota de usuario, ver el siguiente comando.
+
+### !usernote
+    !usernote <usuario> [notas_de_usuario=ninguna]
+
+Agrega una nota de usuario, que después es visible con el comando `!!user`.
+
 ## Comandos de gestión
 
 ### !prefix
