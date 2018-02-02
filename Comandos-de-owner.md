@@ -20,19 +20,22 @@ Estos comandos están orientados a los owner o moderadores del servidor. Se reco
 
 ## Comandos de entretención
 
-### Macros: !set y !unset
-Estos comandos habilitarán el uso de macros en el servidor, los cuales son básicamente mostrar una imagen, un texto, o ámbos, mediante el comando !<macro>. Para crear uno, utiliza: 
+### Macros
+Los macros permiten mostrar una imagen, un texto, o ámbos, de forma rápida. Serán habilitados mediante algunos
+comandos, y para utilizarlos es tan simple como llamar !<nombre_macro>.
+
+#### !set
 ```
 Sólo texto: !set <nombre> <texto>
 Embed: !set <nombre> [url_imagen] | [título] | [descripción] | [color_embed]
 ```
-#### Solo texto
+##### Solo texto
 El macro enviará un mensaje con el texto deseado.
 Por ejemplo, `!set xd :regional_indicator_x: :regional_indicator_d:` producirá lo siguiente:
 
 ![Sólo texto](https://imgur.com/4F2kt3Nl.png)
 
-#### Embed
+##### Embed
 ```
 !set <nombre> [url_imagen] | [título] | [descripción] | [color_embed]
 ```
@@ -48,6 +51,16 @@ Si quieres omitir algún parámetro, agrega un pipe de nuevo, por ejemplo, `!set
 
 ##### Embed con imagen enviada desde Discord
 Puedes usar una imagen enviada con Discord para crear un macro. El parámetro url_imagen será omitido. Por ejemplo, si utilizas `!set nombre | título` con una imagen insertada en el mensaje, se creará un macro con "título", y la imagen enviada.
+
+#### !unset
+    !unset <nombre_macro>
+
+Elimina el macro
+
+#### !rename
+    !rename <nombre_macro> <nuevo_nombre>
+
+Cambia el nombre de un macro actual del servidor.
 
 ### !starboard 
     !starboard <channel/disable/count/emojis/delemojis/nsfw> <args>
