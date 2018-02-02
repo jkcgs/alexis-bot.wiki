@@ -1,7 +1,7 @@
 Estos comandos están orientados a los owner o moderadores del servidor. Se recomienda tener activado el modo desarrollador para copiar las IDs de los elementos involucrados (mensajes, usuarios, canales)
 
 * Comandos de entretención
-  * [Macros: !set y !unset](#macros-set-y-unset)
+  * [Macros](#macros)
   * [Starboard](#starboard)
   * [Feed de Reddit](#reddit)
 * Comandos de moderación
