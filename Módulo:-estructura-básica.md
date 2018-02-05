@@ -1,7 +1,7 @@
 Los módulos deben ir en la carpeta `alexis/modules`, y pueden estar en una subcarpeta, según sea necesario. El nombre del archivo `.py` ni el de la clase que herede a `Command` son relevantes, pero sería adecuado darles un nombre único. La estructura básica, en cuanto a código, es la siguiente:
 
 ```py
-from alexis.base.command import Command
+from alexis import Command
 
 
 class Ping(Command):
