@@ -50,9 +50,23 @@ Argumentos pasados al comando, sin contar el comando mismo.
 #### async def answer(self, content='', to_author=False, withname=True, **kwargs)
 Envía un mensaje al canal desde donde se originó el mensaje, y que generó el comando.
 
-**content** *(str)*: El contenido textual a enviar. Si este es una instancia de `discord.Embed`, se pasará como `embed` a la función `discord.bot.send_message` que enviará el mensaje.
+**content** *(str, discord.Embed)*: El contenido textual a enviar. Si este es una instancia de `discord.Embed`, se pasará como `embed` a la función `discord.bot.send_message` que enviará el mensaje.
 
 **to_author** *(bool)*: En vez de enviar el mensaje al canal donde se originó el comando, enviarlo por PM al autor de dicho comando. Si el comando se originó vía PM, esto no tiene efecto.
 
 **withname** *(bool)*: Agregar el nombre del autor del mensaje a la respuesta textual. Será en el formato "{display_name}, (content...)", o "{display_name}" solamente, si no lleva contenido textual.
 **\*\*kwargs** *(dict)*: Argumentos adicionales para pasar a la función `discord.bot.send_message`, por ejemplo, "embed".
+
+#### async def answer_embed(self, msg, delete_trigger=False, withname=True)
+Funciona igual a `answer()`, pero genera automáticamente un Embed con el mensaje pasado, y tiene la facultad de eliminar el mensaje que activó el comando. Adicionalmente, en el Embed a enviar se agrega el nombre de quien activó el comando.
+
+**msg** *(str, discord.Embed)*: Si es un `str`, genera un Embed, donde `msg` será su `description`. Si es un Embed, no se genera un Embed.
+
+**delete_trigger** *(bool)*: Intenta eliminar el mensaje que activó el comando. Requiere los permisos de gestión de mensajes en el servidor. Esto no tiene efecto en mensajes vía PM.
+
+**withname** *(bool)*: Determina si agregar o no un footer con el nombre de quien activó el comando.
+
+#### async def typing(self)
+Envía el estado "{bot} is typing" al canal donde se recibió el comando. Este estado se desactiva automáticamente cuando el bot envía una respuesta o después de 10 segundos.
+
+
