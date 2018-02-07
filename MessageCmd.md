@@ -4,51 +4,50 @@ Nota: La instancia de esta clase sólo está disponible dentro de la función `h
 
 (TODO: Documentar la clase MessageCmd)
 
-### Clase MessageCmd
-#### Atributos
+### Atributos
 
-##### bot
+#### bot
 Contiene una referencia al bot que se está ejecutando.
 
-##### message
+#### message
 Referencia a la instancia de `discord.Message` que originó el comando.
 
-##### channel
+#### channel
 Referencia al `discord.Channel` donde se ejecutó el comando, ya sea un canal de una Guild o por mensaje privado.
 
-##### author
+#### author
 El `discord.Member` o `discord.User` (para PMs) que ejecutó el comando.
 
-##### text
+#### text
 El contenido sin procesar del mensaje.
 
-##### is_owner
+#### is_owner
 Un valor booleano que indica si el usuario que envió el mensaje es un `owner` 
 
-##### own
+#### own
 Valor booleano que indica si el mensaje lo envió el mismo bot.
 
-##### is_cmd
+#### is_cmd
 Valor booleano que indica si el mensaje representa un comando (podría ser un mensaje que genera un handler StartsWith o un handler de mención).
 
-##### prefix
+#### prefix
 El prefijo de comandos configurado para el canal actual. En el caso de ser un `PrivateChannel`, es el prefijo por defecto.
 
-##### lang
+#### lang
 Una referencia a SingleLanguage con el idioma del servidor actual (o el idioma por defecto si es un `PrivateChannel`).
 
-##### config
+#### config
 Instancia de `ServerConfigMgrSingle` para la configuración del servidor actual.
 
-##### argc
+#### argc
 Cuenta de argumentos pasadas al comando.
 
-##### args
+#### args
 Argumentos pasados al comando, sin contar el comando mismo.
 
-#### Métodos
+### Métodos
 
-##### async def answer(self, content='', to_author=False, withname=True, **kwargs)
+#### async def answer(self, content='', to_author=False, withname=True, **kwargs)
 Envía un mensaje al canal desde donde se originó el mensaje, y que generó el comando.
 
 **content** *(str)*: El contenido textual a enviar. Si este es una instancia de `discord.Embed`, se pasará como `embed` a la función `discord.bot.send_message` que enviará el mensaje.
