@@ -52,6 +52,11 @@ Si quieres omitir algún parámetro, agrega un pipe de nuevo, por ejemplo, `!set
 ##### Embed con imagen enviada desde Discord
 Puedes usar una imagen enviada con Discord para crear un macro. El parámetro url_imagen será omitido. Por ejemplo, si utilizas `!set nombre | título` con una imagen insertada en el mensaje, se creará un macro con "título", y la imagen enviada.
 
+##### Macro con formato
+Es posible agregar parámetros a un macro. Por ejemplo, si el macro contiene el texto `Hola {0}`, y el macro se usa como `!macro mundo`, el resultado sería `<usuario>, Hola mundo`.
+
+Es posible utilizarlo con varios *placeholders*, ennumerados desde el 0 hasta N. El orden de aparición en el texto no es importante, y pueden aparecer varias veces, por ejemplo, `Hola {1}, soy {0} y tu {1}`, entonces si se usa como `!macro uno dos`, entonces el resultado será `Usuario, Hola dos, soy uno y tu dos`.
+
 #### !unset
     !unset <nombre_macro>
 
