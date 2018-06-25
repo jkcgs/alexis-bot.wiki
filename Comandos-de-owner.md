@@ -9,7 +9,7 @@ Estos comandos están orientados a los owner o moderadores del servidor. Se reco
   * [Mute](#mute)
   * [Kick](#kick)
   * [Ban (!realban)](#realban)
-  * [Eliinar reacciones](#clearreactions-clr)
+  * [Eliminar reacciones](#clearreactions-clr)
   * [Información de usuarios](#user-user)
   * [Notas de usuario](#usernote)
 * Comandos de gestión
@@ -109,6 +109,8 @@ Kickea a un usuario del servidor. Le envía un mensaje directo al usuario con el
     !realban <id, mención> [días-eliminar-mensajes (0-7)] [razón]
 
 Banea a un usuario del servidor. Se da la opción de eliminar sus mensajes del servidor dado un rango de días, los cuales, si son cero, no se borra nada. También se puede agregar una razón, la cual será enviada en un mensaje directo al usuario que se le enviará al momento de ser baneado. **Requiere darle permisos de ban al bot**.
+
+Nota: Este comando funciona cuando quiere, se recomienda usar la funcionalidad directa de Discord.
 
 ### !clearreactions, !clr
     !clr [#canal=actual] <id_mensaje1> ... <id_mensajeN>
