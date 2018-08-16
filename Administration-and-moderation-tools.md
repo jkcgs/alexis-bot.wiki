@@ -1,0 +1,1 @@
+This page is not ready yet. Please, refer to [this guide](https://github.com/jkcgs/alexis-bot/wiki/Comandos-de-owner) (in Spanish) for now.
