@@ -116,7 +116,9 @@ Nota: Este comando funciona cuando quiere, se recomienda usar la funcionalidad d
     !clr [#canal=actual] <id_mensaje1> ... <id_mensajeN>
 
 Elimina todas las reacciones de un mensaje, según el canal y una o más IDs de mensajes.
+
 Ejemplos:
+
     !clr #general 403229930483089430 403230093037535232
     !clr 403230093037535232
 
